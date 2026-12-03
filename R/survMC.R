@@ -97,7 +97,16 @@ survMC <- function(m,n,Time,Event,chains,adapt,iter,data)
 
   params <- c("beta","dL0")
 
-  inits <-  function(){list( beta = rep(0,p), dL0 = rep(0.0001,bigt))}
+  # Explicit initial values: JAGS 5 no longer guarantees that default
+  # initial values give a positive intensity wherever an event is observed
+  inits <- function(){
+    dl0 <- vapply(seq_len(t.len), function(j){
+      at.risk <- sum(data$OS >= u2[j])
+      events <- sum(data$Death == 1 & data$OS >= u2[j] & data$OS < u2[j + 1])
+      (events + 0.5) / max(at.risk, 1)
+    }, numeric(1))
+    list(beta = rep(0, 2), dL0 = dl0)
+  }
 
   x2 <- rep(0,nrow(data))
 
@@ -112,6 +121,7 @@ survMC <- function(m,n,Time,Event,chains,adapt,iter,data)
 
     jags <- jags.model(textConnection(model_jags),
                        data = datafi,
+                       inits = inits,
                        n.chains = chains,
                        n.adapt = adapt)
 

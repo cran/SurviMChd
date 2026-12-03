@@ -12,7 +12,7 @@
 
 #' @return beta1[1] Posterior estimates of regression coefficients and deviance
 #' @import R2jags
-#' @import dplyr
+#' @importFrom dplyr %>% mutate if_else
 #'
 #' @author Atanu Bhattacharjee and Akash Pawar
 #' @examples
@@ -128,7 +128,7 @@ survweibMC <- function(m1,n1,m2,n2,chains,iter,data){
   #-------------------------------------------------------------------------------
   # initial values
   inits<-function(){list(beta1=c(rep(0,6)),tauz=1,
-                         beta2=c(rep(0,M)),r1=0,r2=0,
+                         beta2=c(rep(0,M)),r1=0,r2=0,p=1,tau=diag(1,2),
                          U=matrix(rep(0,(nrow(data)*2)),nrow(data),2))}
   params1 <- c("beta1")
 

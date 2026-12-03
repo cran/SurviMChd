@@ -11,7 +11,7 @@
 #' @param data High dimensional data having survival duration as (OS), event information as Death (1 if died, or 0 if alive).
 #' @return survexpMCout A data set listing estimated posterior means and deviances
 #' @import R2jags
-#' @import dplyr
+#' @importFrom dplyr %>% mutate if_else
 #' @importFrom stats cor step
 #'
 #' @author Atanu Bhattacharjee and Akash Pawar

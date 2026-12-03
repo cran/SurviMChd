@@ -1,5 +1,5 @@
-5edf581a5037899007ffb396e8f9116b *DESCRIPTION
-1e1f1c41ed65945327445b18b074509b *NAMESPACE
+62fd00fc6aee9cf58c9b006d71aeba9b *DESCRIPTION
+ab8f263f019854e0e8a5c70d38edf98d *NAMESPACE
 37dd7b124fd0ceac9cd39fc72ef37031 *R/fraidm.R
 6d3ab2036a989cffd6d93d7957b4e854 *R/fraidpm.R
 e4d8361d22650b073b203b21d07c5e45 *R/frailty.R
@@ -7,10 +7,10 @@ e48eeef81683debd889ec2dd3d04d948 *R/frairand.R
 dd51926e53dcf700cccf136e9f38c303 *R/headnneck.R
 7a1cedef9cbc895c934b28ecbcba5ed6 *R/hnscc.R
 4afcfbf5b946e911c990935661600355 *R/mcsurv.R
-ddc78fc4ef84ae16267ae43f159e9a0e *R/survMC.R
-a6482504d4fc947ca279e8609f62550b *R/survMCmulti.R
-993b4fc6129628ffdd72a6a2166cc403 *R/survexpMC.R
-e6dd28f3c2e1c37d5c048f6adad7d960 *R/survweibMC.R
+49b967cb36bc8da7ffaba80a197107cb *R/survMC.R
+5cb30db4666e5fdee41ebb47848d42ab *R/survMCmulti.R
+3781bdf0b719abff786b0d5ac5a49fd9 *R/survexpMC.R
+720d024136dd2377f7068f5b8ceb8479 *R/survweibMC.R
 ad5b479f23851a30f235f0589a4e6783 *data/frailty.rda
 e33d9b8693638e2e4b64bc7e0c3a97fd *data/headnneck.rda
 05de86243c1189f8b35b8f40178a5e21 *data/hnscc.rda
